@@ -1,7 +1,11 @@
 
 Network Flow Prompts Used
 - Used Majorily to fix Latex Issues
-- 
+- Python code to implement MaxFlow class (Edmonds–Karp) method
+- Write a Synthetic CAP instance generator
+- Elaborate on the complexity analysis that predicts the polynomial running time shown in the graph.
+- Relation between max network flow and bipartitite matching?
+
 
 NP Prompts Used
 - 
