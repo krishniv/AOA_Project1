@@ -8,4 +8,8 @@ Network Flow Prompts Used
 
 
 NP Prompts Used
-- 
+- Verify random graph generation code for vertex cover testing
+- Format experimental results table in IEEE LaTeX style
+- Analyze time complexity of greedy algorithm implementation
+- ix runtime graph visualization with vastly different scales
+- Check BibTeX citation format for IEEE conference paper
